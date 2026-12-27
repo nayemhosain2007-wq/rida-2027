@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2027 // Ridaaaaa</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            background: radial-gradient(circle at top, #3b0d24 0%, #190814 55%, #0b0409 100%);
+            color: #fff1f5;
+            font-family: 'Georgia', 'Times New Roman', serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .floating-hearts {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 0;
+        }
+
+        .heart {
+            position: absolute;
+            bottom: -40px;
+            color: rgba(255, 122, 162, 0.35);
+            animation: floatUp linear infinite;
+            user-select: none;
+        }
+
+        @keyframes floatUp {
+            0% {
+                transform: translateY(0) scale(0.85) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.85;
+            }
+            85% {
+                opacity: 0.65;
+            }
+            100% {
+                transform: translateY(-110vh) scale(1.25) rotate(18deg);
+                opacity: 0;
+            }
+        }
+
+        .card {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 700px;
+            background: rgba(34, 10, 24, 0.78);
+            border: 1px solid rgba(255, 166, 196, 0.35);
+            border-radius: 24px;
+            padding: 38px 32px;
+            box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 40px rgba(255, 92, 141, 0.16);
+            backdrop-filter: blur(12px);
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 999px;
+            background: rgba(255, 122, 162, 0.16);
+            border: 1px solid rgba(255, 182, 206, 0.35);
+            color: #ffc2d4;
+            font-size: 0.85rem;
+            letter-spacing: 1.4px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(1.85rem, 4.5vw, 2.7rem);
+            color: #ffd6e4;
+            text-shadow: 0 0 22px rgba(255, 110, 155, 0.45);
+            margin-bottom: 18px;
+            line-height: 1.25;
+        }
+
+        .wish-text {
+            text-align: left;
+            font-size: 1.06rem;
+            line-height: 1.85;
+            color: #fce7ef;
+            margin-bottom: 24px;
+        }
+
+        .wish-text p {
+            margin-bottom: 14px;
+        }
+
+        .shayari-box {
+            background: rgba(255, 255, 255, 0.05);
+            border-left: 3px solid #ff7aa2;
+            border-radius: 14px;
+            padding: 20px 22px;
+            text-align: center;
+            margin: 22px 0 26px;
+            color: #ffe4ee;
+            font-style: italic;
+            line-height: 1.9;
+            font-size: 1.05rem;
+        }
+
+        .final-love {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: #ff9ebb;
+            margin-bottom: 22px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #ff5c8d, #ff8fab);
+            color: #fff;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 999px;
+            font-size: 0.98rem;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(255, 92, 141, 0.35);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 30px rgba(255, 92, 141, 0.5);
+        }
+
+        .note {
+            margin-top: 14px;
+            min-height: 24px;
+            color: #ffd1e0;
+            font-size: 0.98rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-hearts" id="hearts"></div>
+
+    <main class="card">
+        <div class="badge">2027 • Forever With You</div>
+        <h1>Happy New Year 2027, Ridaaaaa ❤️</h1>
+
+        <div class="wish-text">
+            <p>Log kehte hain naya saal nayi umeedein aur naye khwab lekar aata hai… par sach bataun to mera har khwab, meri har dua aur meri har khushi ka naam sirf <strong>tum</strong> ho.</p>
+            <p>Pichla saal khoobsurat tha kyunki usmein tum thi, aur aane wala 2027 isse bhi zyada khaas hoga kyunki main usay sirf tumhare saath, tumhare pyaar aur tumhari pyari si muskurahat ke saath jeena chahta hoon.</p>
+            <p>Meri princess, meri pazi bedi, tum meri zindagi ka wo sabse haseen hissa ho jise main kabhi khona nahi chahta. Chahe waqt badle ya saal badle, mera pyaar aur meri chahat tumhare liye hamesha waise hi gehri aur bepanah rahegi.</p>
+            <p>Thank you for being mine, for being my peace, and for making my world feel like home. Here’s to another year of loving you endlessly, annoying you a little, and cherishing you forever.</p>
+        </div>
+
+        <div class="shayari-box">
+            Naya saal aaya hai, par meri khwahish wahi purani hai,<br>
+            Har subah tera chehra dekhoon, aur shaam tere naam guzar jaye.<br>
+            Duniya ke liye tu bas ek naam hogi Ridaaaaa,<br>
+            Par mere liye tu meri poori zindagi, meri kahaani hai.<br><br>
+            <strong>— Forever Yours, Sirf Tumhara ❤️</strong>
+        </div>
+
+        <div class="final-love">I love you so much, meri biwi, meri zindagi… ♾️</div>
+
+        <button class="btn" onclick="showerLove()">Send One More Kiss to Ridaaaaa</button>
+        <div class="note" id="loveNote"></div>
+    </main>
+
+    <script>
+        const heartsContainer = document.getElementById("hearts");
+        const symbols = ["♥", "♡", "❤", "✦"];
+
+        function spawnHeart(sizeBoost = 0) {
+            const el = document.createElement("div");
+            el.className = "heart";
+            el.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+            el.style.left = Math.random() * 100 + "vw";
+            el.style.fontSize = (16 + Math.random() * 20 + sizeBoost) + "px";
+            const duration = 6 + Math.random() * 6;
+            el.style.animationDuration = duration + "s";
+            heartsContainer.appendChild(el);
+            setTimeout(() => el.remove(), duration * 1000);
+        }
+
+        for (let i = 0; i < 16; i++) {
+            setTimeout(() => spawnHeart(), i * 350);
+        }
+        setInterval(() => spawnHeart(), 900);
+
+        const notes = [
+            "2027 ka har din sirf tumhare naam, meri jaan. 🌹",
+            "Pazi bedi ho tum, par dil ki sabse pyari queen bhi tum hi ho. 👑",
+            "Dooriyaan kuch bhi hon, dil hamesha tumhare paas hai. ❤️"
+        ];
+        let noteIdx = 0;
+
+        function showerLove() {
+            for (let i = 0; i < 18; i++) {
+                setTimeout(() => spawnHeart(10), i * 60);
+            }
+            document.getElementById("loveNote").textContent = notes[noteIdx % notes.length];
+            noteIdx++;
+        }
+    </script>
+</body>
+</html>
